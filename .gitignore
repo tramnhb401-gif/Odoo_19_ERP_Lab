@@ -1,0 +1,27 @@
+﻿# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Odoo configuration containing master password
+config/odoo.conf
+
+# Database backups and dumps
+backups/
+*.zip
+*.dump
+*.sql
+
+# Database and filestore
+filestore/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

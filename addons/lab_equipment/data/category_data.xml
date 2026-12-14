@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="category_computer" model="lab.equipment.category">
+        <field name="name">Computer</field>
+    </record>
+
+    <record id="category_monitor" model="lab.equipment.category">
+        <field name="name">Monitor</field>
+    </record>
+
+    <record id="category_printer" model="lab.equipment.category">
+        <field name="name">Printer</field>
+    </record>
+</odoo>
